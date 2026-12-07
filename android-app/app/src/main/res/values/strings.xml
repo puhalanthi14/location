@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LocateGuard</string>
+    <string name="device_admin_description">Allows LocateGuard to turn ON location services remotely when your device is lost.</string>
+</resources>

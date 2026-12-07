@@ -1,0 +1,16 @@
+{
+  "name": "locateguard-backend",
+  "version": "1.0.0",
+  "description": "Single-admin remote location activation & device tracking relay server for LocateGuard",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "sim": "node scripts/simulate-phone.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}

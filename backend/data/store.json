@@ -1,0 +1,164 @@
+{
+  "devices": {
+    "sim-phone-01": {
+      "deviceId": "sim-phone-01",
+      "createdAt": 1796634870101,
+      "locationHistory": [
+        {
+          "latitude": 10.791163377664814,
+          "longitude": 78.70387689339807,
+          "accuracy": 6.2,
+          "provider": "gps",
+          "source": "internet",
+          "timestamp": 1796635369837,
+          "mapsUrl": "https://maps.google.com/?q=10.791163377664814,78.70387689339807"
+        },
+        {
+          "latitude": 10.79113818599649,
+          "longitude": 78.70376832850847,
+          "accuracy": 6.2,
+          "provider": "gps",
+          "source": "internet",
+          "timestamp": 1796634914985,
+          "mapsUrl": "https://maps.google.com/?q=10.79113818599649,78.70376832850847"
+        }
+      ],
+      "name": "Simulated Android Phone",
+      "model": "Pixel 8 (Sim)",
+      "phoneNumber": "+919876543210",
+      "hasDeviceOwner": true,
+      "hasWriteSecureSettings": true,
+      "locationEnabled": true,
+      "wifiEnabled": true,
+      "batteryLevel": 84,
+      "lastSeen": 1796635380686,
+      "lastLocation": {
+        "latitude": 10.791163377664814,
+        "longitude": 78.70387689339807,
+        "accuracy": 6.2,
+        "provider": "gps",
+        "source": "internet",
+        "timestamp": 1796635369837,
+        "mapsUrl": "https://maps.google.com/?q=10.791163377664814,78.70387689339807"
+      },
+      "androidVersion": "15",
+      "sdkInt": 35,
+      "carrier": "Jio 5G",
+      "networkType": "WIFI",
+      "mobileDataEnabled": false,
+      "isCharging": false,
+      "storageFreeGb": 74.2,
+      "storageTotalGb": 128,
+      "ramFreeMb": 3420,
+      "ramTotalMb": 8192,
+      "lastStatusNote": "Basic device details refreshed"
+    }
+  },
+  "commands": [
+    {
+      "commandId": "9b135aff-c886-4829-bb33-147dc7222db4",
+      "deviceId": "sim-phone-01",
+      "type": "ENABLE_LOCATION_AND_REPORT",
+      "payload": {
+        "enableWifi": true,
+        "requestedAt": 1796634914376
+      },
+      "status": "acked",
+      "createdAt": 1796634914376,
+      "ackedAt": 1796634914380,
+      "result": {
+        "locationTurnedOn": true,
+        "methodUsed": "WRITE_SECURE_SETTINGS"
+      }
+    },
+    {
+      "commandId": "f2ce43a2-b23e-492e-bf3a-447929dacc2f",
+      "deviceId": "sim-phone-01",
+      "type": "DISABLE_LOCATION",
+      "payload": {
+        "requestedAt": 1796635367075
+      },
+      "status": "acked",
+      "createdAt": 1796635367075,
+      "ackedAt": 1796635367079,
+      "result": {
+        "locationTurnedOn": false,
+        "methodUsed": "DEVICE_OWNER"
+      }
+    },
+    {
+      "commandId": "d14f7550-f8ff-4a6d-8928-f483b3764a7a",
+      "deviceId": "sim-phone-01",
+      "type": "ENABLE_LOCATION_AND_REPORT",
+      "payload": {
+        "requestedAt": 1796635369378
+      },
+      "status": "acked",
+      "createdAt": 1796635369378,
+      "ackedAt": 1796635369380,
+      "result": {
+        "locationTurnedOn": true,
+        "methodUsed": "DEVICE_OWNER"
+      }
+    },
+    {
+      "commandId": "f3c58cf5-8a74-4e7a-85e8-ff7f9f6366d9",
+      "deviceId": "sim-phone-01",
+      "type": "DISABLE_INTERNET",
+      "payload": {
+        "requestedAt": 1796635373315
+      },
+      "status": "acked",
+      "createdAt": 1796635373315,
+      "ackedAt": 1796635373317,
+      "result": {
+        "wifiEnabledNow": false,
+        "methodUsed": "DEVICE_OWNER_WIFI"
+      }
+    },
+    {
+      "commandId": "c5da4177-dbd5-4ba4-bd34-c3de9e8d6891",
+      "deviceId": "sim-phone-01",
+      "type": "DISABLE_INTERNET",
+      "payload": {
+        "requestedAt": 1796635375618
+      },
+      "status": "acked",
+      "createdAt": 1796635375618,
+      "ackedAt": 1796635375619,
+      "result": {
+        "wifiEnabledNow": false,
+        "methodUsed": "DEVICE_OWNER_WIFI"
+      }
+    },
+    {
+      "commandId": "e5fddd18-c507-483f-8284-db68d5824c0b",
+      "deviceId": "sim-phone-01",
+      "type": "ENABLE_INTERNET",
+      "payload": {
+        "requestedAt": 1796635378522
+      },
+      "status": "acked",
+      "createdAt": 1796635378522,
+      "ackedAt": 1796635378523,
+      "result": {
+        "wifiEnabledNow": true,
+        "methodUsed": "DEVICE_OWNER_WIFI"
+      }
+    },
+    {
+      "commandId": "a17e6f26-79f1-435a-8014-31fe3eaee597",
+      "deviceId": "sim-phone-01",
+      "type": "COLLECT_DEVICE_INFO",
+      "payload": {
+        "requestedAt": 1796635380683
+      },
+      "status": "acked",
+      "createdAt": 1796635380683,
+      "ackedAt": 1796635380684,
+      "result": {
+        "methodUsed": "DEVICE_INFO"
+      }
+    }
+  ]
+}
